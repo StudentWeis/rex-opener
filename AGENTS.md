@@ -15,6 +15,7 @@ Lightweight macOS Launch Services bridge (`RexOpener.app`) that routes `Cmd + Cl
 - Keep configuration, implementation, and documentation owning their own facts without duplicating CLI flags or file listings unnecessarily.
 - Keep checks and fixes separate. Review diffs after any hook or formatter fix and never auto-stage files.
 - Verify according to the scope of change and report actual checks run, unverified paths, and macOS/environment constraints.
+- Follow [contribution-flow](.agents/skills/contribution-flow/SKILL.md) for branches, commits, PRs, pre-merge squash-rebase, and merge authorization.
 
 ## Project Boundaries
 
