@@ -4,7 +4,7 @@ Lightweight macOS Launch Services bridge (`RexOpener.app`) that routes `Cmd + Cl
 
 ## Entry Points
 
-- Environment & toolchain: macOS with Xcode Command Line Tools (`swiftc`, `codesign`); repository file checks use `hk` (>= 2.15.0), `uv`, and `python3`.
+- Environment & toolchain: macOS with Xcode Command Line Tools (`swiftc`, `codesign`); repository file checks use `hk` (>= 2.16.0), `uv`, and `python3`.
 - Source & build: `main.swift`, `Info.plist`, and `build.sh` (builds `build/RexOpener.app`, ad-hoc signs it, and copies it to `${REX_OPENER_INSTALL_DIR:-$HOME/Applications}/RexOpener.app`).
 - Local checks: run `swiftc -typecheck main.swift` for side-effect-free Swift validation, override `REX_OPENER_INSTALL_DIR` to a temporary directory if testing `./build.sh`, and run `hk check --all` for repository file checks (`hk install` enables the pre-commit hook).
 - Documentation: user overview and setup instructions live in [README.md](./README.md).
